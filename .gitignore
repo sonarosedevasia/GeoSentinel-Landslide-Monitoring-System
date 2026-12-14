@@ -1,0 +1,31 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Build files
+.dist/
+dist/
+build/
+.pio/
+
+# VS Code settings
+.vscode/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Sensitive information
+.env
+.env.*
+secrets.h
+
+# Temporary files
+*.log
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
